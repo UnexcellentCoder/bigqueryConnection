@@ -1,0 +1,20 @@
+google:
+  cloud:
+    kms:
+      project-id: your-gcp-project-id
+      location-id: us-central1
+      key-ring-id: your-key-ring
+      crypto-key-id: your-crypto-key
+    bigquery:
+      project-id: your-gcp-project-id
+      location-id: US
+      # Connection & timeout (HTTP2 built-in pool)
+      connect-timeout-ms: 5000
+      read-timeout-ms: 60000
+      # Retry settings
+      max-retries: 3
+      initial-retry-delay-ms: 500
+      max-retry-delay-ms: 10000
+      retry-delay-multiplier: 2.0
+    credentials:
+      encrypted-file-path: gs://your-bucket/encrypted-sa-key.json.enc
